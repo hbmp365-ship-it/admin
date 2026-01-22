@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900;
+  }
+}
+
+/* Custom scrollbar for horizontal table scrolling if needed */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
